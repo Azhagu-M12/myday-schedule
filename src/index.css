@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cream-50 text-mocha-800 font-body antialiased;
+  }
+  ::selection {
+    @apply bg-nude-300 text-mocha-900;
+  }
+}
+
+@layer components {
+  .input-field {
+    @apply w-full rounded-xl border border-cream-300 bg-white/80 px-3.5 py-2.5 text-sm text-mocha-800
+      placeholder:text-mocha-200 outline-none transition
+      focus:border-nude-400 focus:ring-2 focus:ring-nude-300/40;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-mocha-600 px-5 py-2.5
+      text-sm font-semibold text-cream-50 shadow-soft transition hover:bg-mocha-500
+      active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-cream-300
+      bg-white/70 px-4 py-2.5 text-sm font-medium text-mocha-600 transition
+      hover:border-nude-300 hover:bg-cream-100 hover:text-mocha-700 active:scale-[0.98];
+  }
+}
